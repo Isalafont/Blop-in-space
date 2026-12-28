@@ -1,0 +1,18 @@
+/* Le champ du prénom, sur l'écran d'accueil. */
+.champ {
+  display: flex; flex-direction: column; align-items: center; gap: 4px;
+  font-weight: 600; font-size: calc(15px * var(--u));
+  color: var(--creme);
+  cursor: text;
+}
+.champ__saisie {
+  box-sizing: border-box; width: min(70vw, calc(260px * var(--u)));
+  padding: .35em 1em;
+  font: 800 calc(22px * var(--u)) var(--police-texte); text-align: center;
+  color: var(--creme);
+  background: var(--voile);
+  border: 3px solid var(--voile-fort); border-radius: var(--rond);
+  /* Le corps de page interdit la sélection : on la rend au champ. */
+  user-select: text; -webkit-user-select: text;
+  touch-action: manipulation;
+}

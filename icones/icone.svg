@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs><linearGradient id="ciel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#140f36"/><stop offset=".55" stop-color="#2a1760"/><stop offset="1" stop-color="#4a2078"/></linearGradient></defs>
+  <rect width="512" height="512" fill="url(#ciel)"/>
+  <g fill="#fff3df"><circle cx="70" cy="90" r="5"/><circle cx="440" cy="150" r="4"/><circle cx="120" cy="400" r="4"/><circle cx="400" cy="420" r="6"/><circle cx="250" cy="60" r="3"/></g>
+  <path d="M390 62l14 28.6 31.6 4.6-23 22.2 5.4 31.4-28-14.8-28.2 14.8 5.4-31.4-23-22.2 31.6-4.6z" fill="#ffd23f" stroke="#f5a300" stroke-width="8" stroke-linejoin="round"/>
+  <g transform="translate(236 276) rotate(-24) scale(5.4)">
+    <path d="M-10 28Q0 78 10 28z" fill="#ff5a3c"/><path d="M-6 28Q0 58 6 28z" fill="#ffd23f"/>
+    <path d="M-13 6l-16 28 18-7zM13 6l16 28-18-7z" fill="#ff5a3c"/>
+    <path id="corps" d="M0-40C22-22 20 18 13 30h-26C-20 18-22-22 0-40z" fill="#fff3df"/>
+    <clipPath id="c"><use href="#corps"/></clipPath>
+    <g clip-path="url(#c)" fill="#ff5a3c"><rect x="-30" y="-45" width="60" height="26"/><rect x="-30" y="22" width="60" height="12"/></g>
+    <circle cx="0" cy="-1" r="8.5" fill="#35c9c0" stroke="#1a1340" stroke-width="3"/><circle cx="-2.6" cy="-3.8" r="2.4" fill="#fff" opacity=".75"/>
+  </g>
+</svg>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blop dans l'espace</title>
+<meta name="description" content="Un petit jeu tactile pour les 3 à 5 ans : piloter une fusée du bout du doigt, traverser le système solaire et compter jusqu'à 100 étoiles.">
+<meta name="author" content="Isabelle Lafont">
+<meta name="theme-color" content="#1a1340">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Blop">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icones/icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icones/icone-180.png">
+<link rel="preload" href="polices/bagel-fat-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<canvas class="ciel" id="jeu" aria-label="Le ciel : glisse le doigt pour piloter la fusée et attraper les étoiles"></canvas>
+
+<div class="score" id="score">
+  <svg class="score__etoile" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3l5.2 10.6 11.7 1.7-8.5 8.2 2 11.6L20 29.6 9.6 35.1l2-11.6-8.5-8.2 11.7-1.7z"/></svg>
+  <span class="score__nombre" id="n">0</span>
+</div>
+
+<button class="bouton-son" id="son" type="button" aria-pressed="true" aria-label="Son">
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <path class="bouton-son__haut-parleur" d="M4 9.5h3.2L12 5.5v13l-4.8-4H4z"/>
+    <g class="bouton-son__ondes"><path d="M15.5 9a4.2 4.2 0 010 6"/><path d="M18 6.5a7.8 7.8 0 010 11"/></g>
+    <g class="bouton-son__croix"><path d="M16 9.5l5 5M21 9.5l-5 5"/></g>
+  </svg>
+</button>
+
+<p class="nom-planete" id="nom" aria-live="polite"></p>
+
+<section class="ecran" id="accueil">
+  <h1 class="titre">
+    <span class="titre__gros" id="titreGros">Blop</span>
+    <span class="titre__petit">dans l'espace</span>
+  </h1>
+  <div class="ecran__actions">
+    <label class="champ" for="prenom">
+      <span class="champ__libelle">Prénom du joueur</span>
+      <input class="champ__saisie" id="prenom" type="text" maxlength="14" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="go">
+    </label>
+    <button class="bouton-rond bouton-rond--jouer" id="jouer" type="button" aria-label="Jouer">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17a1 1 0 001.5.9l14-8.5a1 1 0 000-1.8l-14-8.5A1 1 0 006 3.5z"/></svg>
+    </button>
+  </div>
+  <p class="credit">Un jeu d'Isabelle Lafont</p>
+</section>
+
+<section class="ecran" id="fin" hidden>
+  <h2 class="titre titre--fin">
+    <span class="titre__gros" id="finGros">Bravo !</span>
+    <span class="titre__petit" id="finPetit">100 étoiles !</span>
+  </h2>
+  <div class="ecran__place" id="place" role="img" aria-label="Le système solaire dans l'ordre : le Soleil, Mercure, Vénus, la Terre, la station ISS, la Lune, Mars, Jupiter et ses quatre lunes, Saturne, Uranus, Neptune"></div>
+  <button class="bouton-rond bouton-rond--rejouer" id="rejouer" type="button" aria-label="Rejouer">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 12a7.5 7.5 0 1 1-2.4-5.5"/><path d="M19.5 3.5v4.6h-4.6"/></svg>
+  </button>
+  <p class="credit">Un jeu d'Isabelle Lafont</p>
+</section>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

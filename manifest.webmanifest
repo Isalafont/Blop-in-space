@@ -1,0 +1,16 @@
+{
+  "name": "Blop dans l'espace",
+  "short_name": "Blop",
+  "description": "Un petit jeu tactile pour les 3 à 5 ans : traverser le système solaire en fusée et compter jusqu'à 100 étoiles.",
+  "lang": "fr",
+  "start_url": ".",
+  "scope": ".",
+  "display": "fullscreen",
+  "background_color": "#1a1340",
+  "theme_color": "#1a1340",
+  "icons": [
+    { "src": "icones/icone-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icones/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icones/icone.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

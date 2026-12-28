@@ -1,0 +1,28 @@
+html, body { height: 100%; margin: 0; }
+
+body {
+  background: var(--nuit);
+  color: var(--creme);
+  font-family: var(--police-texte);
+  overflow: hidden;
+  /* Un jeu au doigt : ni défilement, ni zoom, ni sélection de texte par accident. */
+  touch-action: none;
+  overscroll-behavior: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+[hidden] { display: none !important; }
+
+button { font: inherit; color: inherit; border: 0; cursor: pointer; touch-action: manipulation; }
+
+:focus-visible { outline: 4px solid var(--lagon); outline-offset: 4px; }
+
+@keyframes battre { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.08); } }
+@keyframes sauter { 0% { transform: scale(1); } 40% { transform: scale(1.45) rotate(-6deg); } 100% { transform: scale(1); } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

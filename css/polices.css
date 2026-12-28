@@ -1,0 +1,16 @@
+/* Polices embarquées (licence SIL OFL, voir le dossier polices/) : aucun appel à un serveur tiers. */
+@font-face {
+  font-family: "Bagel Fat One";
+  src: url("../polices/bagel-fat-one-latin-400-normal.woff2") format("woff2");
+  font-weight: 400; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Baloo 2";
+  src: url("../polices/baloo-2-latin-600-normal.woff2") format("woff2");
+  font-weight: 600; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Baloo 2";
+  src: url("../polices/baloo-2-latin-800-normal.woff2") format("woff2");
+  font-weight: 800; font-style: normal; font-display: swap;
+}

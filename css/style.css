@@ -1,0 +1,13 @@
+/* Point d'entrée : les jetons d'abord, puis la base, puis un fichier par composant. */
+@import "jetons.css";
+@import "polices.css";
+@import "base.css";
+@import "composants/ciel.css";
+@import "composants/score.css";
+@import "composants/bouton-son.css";
+@import "composants/nom-planete.css";
+@import "composants/ecran.css";
+@import "composants/titre.css";
+@import "composants/champ.css";
+@import "composants/bouton-rond.css";
+@import "composants/credit.css";

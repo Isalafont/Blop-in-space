@@ -1,0 +1,16 @@
+/* Couper ou remettre le son. L'état est porté par aria-pressed. */
+.bouton-son {
+  position: fixed; top: 10px; right: 12px;
+  display: grid; place-items: center;
+  width: calc(46px * var(--u)); height: calc(46px * var(--u));
+  min-width: var(--cible-mini); min-height: var(--cible-mini);
+  border-radius: 50%;
+  background: var(--voile);
+}
+.bouton-son svg {
+  width: 56%; height: 56%;
+  fill: none; stroke: var(--creme); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round;
+}
+.bouton-son__haut-parleur { fill: var(--creme); }
+.bouton-son[aria-pressed="false"] .bouton-son__ondes,
+.bouton-son[aria-pressed="true"] .bouton-son__croix { display: none; }

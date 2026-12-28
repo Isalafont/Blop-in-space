@@ -1,0 +1,39 @@
+/* Jetons de design. Le canvas lit ces mêmes couleurs au démarrage (js/config.js) :
+   changer une valeur ici change aussi la fusée, les étoiles et les feux d'artifice. */
+:root {
+  /* Couleurs : du papier découpé collé sur une nuit violette */
+  --nuit: #1a1340;
+  --ciel-haut: #140f36;
+  --ciel-milieu: #2a1760;
+  --ciel-bas: #4a2078;
+  --tomate: #ff5a3c;
+  --tomate-fonce: #c93a20;
+  --soleil: #ffd23f;
+  --or: #f5a300;
+  --creme: #fff3df;
+  --lagon: #35c9c0;
+  --lagon-fonce: #1f9a93;
+  --trait: #2a1b5e;
+  --ombre: rgba(8, 4, 30, .55);
+  --voile: rgba(255, 243, 223, .14);
+  --voile-fort: rgba(255, 243, 223, .5);
+
+  /* Typographie */
+  --police-titre: "Bagel Fat One", "Arial Rounded MT Bold", "Trebuchet MS", system-ui, sans-serif;
+  --police-texte: "Baloo 2", "Trebuchet MS", system-ui, sans-serif;
+  --titre-gros: clamp(58px, 25vmin, 180px);
+  --titre-petit: clamp(24px, 8.5vmin, 62px);
+  --titre-planete: clamp(40px, 13vmin, 110px);
+
+  /* Espacements et formes */
+  --marge: 16px;
+  --espace: clamp(14px, 5vmin, 44px);
+  --rond: 999px;
+  --cible-mini: 46px; /* plus petite zone tactile admise */
+  --penche: rotate(-4deg);
+
+  /* Échelle du jeu : 1 sur un téléphone, jusqu'à 2,2 sur une tablette. Mise à jour par js/ecran.js. */
+  --u: 1;
+
+  color-scheme: dark;
+}

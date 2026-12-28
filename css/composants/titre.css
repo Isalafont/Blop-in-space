@@ -1,0 +1,23 @@
+/* Le grand titre penché : un mot en jaune, une suite en crème. */
+.titre {
+  margin: 0;
+  font-family: var(--police-titre); font-weight: 400; line-height: .86;
+  transform: var(--penche);
+}
+.titre__gros {
+  display: block;
+  /* --k rétrécit les prénoms longs pour qu'ils tiennent sur une ligne (js/interface.js) */
+  font-size: calc(var(--titre-gros) * var(--k, 1));
+  color: var(--soleil);
+  text-shadow: 0 .055em 0 var(--tomate), 0 .11em 0 var(--ombre);
+  white-space: nowrap;
+}
+.titre__petit {
+  display: block; margin-top: .5em;
+  font-size: calc(var(--titre-petit) * var(--k, 1));
+  color: var(--creme);
+  text-shadow: 0 .08em 0 var(--ombre);
+  overflow-wrap: anywhere;
+}
+.titre--fin .titre__gros { font-size: calc(var(--titre-gros) * .88); }
+.titre--fin .titre__petit { margin-top: .3em; font-size: calc(var(--titre-petit) * 1.15 * var(--k, 1)); }

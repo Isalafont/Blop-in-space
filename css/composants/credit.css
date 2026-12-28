@@ -1,0 +1,8 @@
+/* La signature, discrète, au pied des écrans. Volontairement sans lien : un enfant tape partout. */
+.credit {
+  position: absolute; left: 0; right: 0; bottom: max(10px, env(safe-area-inset-bottom));
+  margin: 0;
+  font-weight: 600; font-size: calc(14px * var(--u)); letter-spacing: .02em;
+  color: var(--creme); opacity: .85;
+  pointer-events: none;
+}

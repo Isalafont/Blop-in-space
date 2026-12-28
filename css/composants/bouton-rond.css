@@ -1,0 +1,27 @@
+/* Le gros bouton rond qui bat comme un cœur : jouer, rejouer. */
+.bouton-rond {
+  --fond: var(--tomate);
+  --tranche: var(--tomate-fonce);
+  --pictogramme: var(--creme);
+  display: grid; place-items: center;
+  width: clamp(96px, 27vmin, 170px); aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--fond);
+  box-shadow: 0 .5rem 0 var(--tranche), 0 .9rem 0 var(--ombre);
+  animation: battre 1.3s ease-in-out infinite;
+}
+.bouton-rond:active { transform: translateY(.3rem); box-shadow: 0 .2rem 0 var(--tranche), 0 .5rem 0 var(--ombre); }
+.bouton-rond svg { width: 46%; height: 46%; }
+
+.bouton-rond--jouer svg { margin-left: 8%; fill: var(--pictogramme); }
+
+.bouton-rond--rejouer {
+  --fond: var(--lagon);
+  --tranche: var(--lagon-fonce);
+  --pictogramme: var(--nuit);
+  width: clamp(84px, 22vmin, 140px);
+}
+.bouton-rond--rejouer svg {
+  width: 56%; height: 56%;
+  fill: none; stroke: var(--pictogramme); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round;
+}
