@@ -127,3 +127,9 @@ La limite : le jeu lui-même est dessiné dans un canvas. Ce qui s'y passe (les 
 - Développé avec Claude (Anthropic), par allers-retours successifs.
 - Tests et direction scientifique : un jeune expert du système solaire, intraitable sur l'ordre des planètes et sur la forme de la Terre.
 - Polices : [Bagel Fat One](https://github.com/JAMO-TYPEFACE/BagelFat) et [Baloo 2](https://github.com/EkType/Baloo2), sous licence SIL Open Font License 1.1 (textes dans `polices/`).
+
+## Droits
+
+© 2026 Isabelle Lafont. Tous droits réservés.
+
+On peut jouer librement et lire le code, mais pas copier, modifier ni redistribuer le jeu, ses dessins ou son code sans accord écrit. Les polices gardent leur propre licence (voir `polices/`).
