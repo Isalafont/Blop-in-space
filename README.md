@@ -6,7 +6,7 @@ Un petit jeu tactile pour les **3 à 5 ans**. On pilote une fusée du bout du do
 
 **▶ Jouer : https://isalafont.github.io/Blop-in-space/**
 
-Sur téléphone ou tablette, de préférence. Rien à installer, rien à lire pour jouer, et on ne peut pas perdre.
+Sur téléphone ou tablette, de préférence, mais aussi sur ordinateur, à la souris ou au clavier. Rien à installer, rien à lire pour jouer, et on ne peut pas perdre.
 
 ## Ce qu'on y fait
 
@@ -18,6 +18,7 @@ Sur téléphone ou tablette, de préférence. Rien à installer, rien à lire po
 | On plante un drapeau sur la Lune | On salue Jupiter et ses quatre lunes | Bravo : 100 étoiles ! |
 
 - **La fusée suit le doigt.** Tant que l'enfant n'a pas touché l'écran, elle bouge toute seule pour montrer comment faire.
+- **Sur ordinateur**, la fusée se pilote avec les flèches du clavier ← ↑ → ↓ ou à la souris. La touche Entrée lance la partie depuis le champ du prénom.
 - **Tout ce qui passe s'attrape** : les étoiles, les petits astronautes, les sélénites qui font « blop », et de temps en temps une comète arc-en-ciel.
 - **Les cailloux ne font pas perdre.** Ils font juste rebondir et tournicoter la fusée.
 - **Chaque arrivée est une fête** : la planète apparaît en grand, son nom s'affiche pour qu'un adulte puisse le lire, et un feu d'artifice éclate.
